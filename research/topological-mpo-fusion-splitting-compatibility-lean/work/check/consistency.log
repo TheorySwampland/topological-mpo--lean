@@ -1,0 +1,4 @@
+19 inputs and 30 build/source/license files match their digests.
+Exact statement header and definitions. 16 local modules including the definition.
+Recorded audits match. Both macOS Comparator reports accepted, sandboxed=false.
+Lake overrides verified for 9 packages.

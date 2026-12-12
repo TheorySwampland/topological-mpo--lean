@@ -8,7 +8,7 @@
 
 原堆叠 $C$ 可能有转移映射看不到的虚拟方向。例如评审中的 $X^{ia}=E_{ai},\ Y^{aj}=E_{aj}$ 给 $C^{ij}=|\Omega\rangle\langle ij|$。所有正长度积的像落在同一直线，物理维数大于一时不能在整个堆叠键上取正定平稳态。证明先切出 $S/(S\cap N)$，才对约化矩阵 $A$ 用正定右形式 $H$ 作相似变换。对 $B_i=H^{1/2} A_i H^{-1/2}$，得到 $\sum_i B_i^\dagger B_i=D I$ 和正定的左特征矩阵，$D$ 是分块后物理维数。相似定理如直接使用，尚须把源和每个通道同乘 $D^{-1/2}$，适配词序和坐标。这里的 [Stationary.lean](../output/MPO/Stationary.lean) 保留因子 $D$，直接证明不变补空间存在。
 
-TNLean 锁 [QICLean 3dd75e73](https://github.com/LionSR/TNLean/blob/4be0153a42371d519310898e7af23385dd84d729/lake-manifest.json)、Lean `4.37.0-rc2`、Mathlib `0c200c9b`。从相似定理的文件按导入行递归计数，得到 50 个 TNLean 和 128 个 QICLean 模块，约 5.54 万行。该数为源码静态估计。题面使用 rc1，故仅移植所需引理，没有编译或认证整套 rc2 库。比对 [QICLean 当前头](https://github.com/LionSR/QICLean/tree/905b6d54f2563f144e7ee7ebc703ff0a5fa7d785)，所用的词代数、迹配对、规范与幂等分解证明相同。投影文件增添导入并调整后段的重编号；分块文件的差异从第 72 行开始，未涉及所移植的第 56–60 行。
+TNLean 锁 [QICLean 3dd75e73](https://github.com/LionSR/TNLean/blob/4be0153a42371d519310898e7af23385dd84d729/lake-manifest.json)、Lean `4.37.0-rc2`、Mathlib `0c200c9b`。从相似定理的文件按导入行递归计数，得到 50 个 TNLean 和 128 个 QICLean 模块，约 5.54 万行。该数为源码静态估计。题面使用 rc1，故仅移植所需引理，没有编译或认证整套 rc2 库。比对 [QICLean 当前头](https://github.com/LionSR/QICLean/tree/905b6d54f2563f144e7ee7ebc703ff0a5fa7d785)，所用的词代数、迹配对、规范与幂等分解证明相同。投影文件增添导入并调整后段的重编号。分块文件的差异从第 72 行开始，未涉及所移植的第 56–60 行。
 
 ## 正词与标签
 

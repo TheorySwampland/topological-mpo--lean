@@ -8,6 +8,8 @@
 
 ### 已有材料
 
+* **已完成。** [主定理](output/Solution.lean)以 $b=2$ 通过[六个检查器的本地重放](work/verification.md)。运行环境为 macOS，Comparator 显式关闭沙箱。重建方法见[工程说明](output/README.md)。
+* [中英引理索引](output/Guide.md)按原稿式号列出实现、端点系数和独立附录。[上游核对](work/upstream.md)说明移植范围及许可。
 * [输入与版本](input/README.md)及[原题](input/atlas/problem/0111-topological-mpo-fusion-splitting-compatibility/source/entry.md)。
 * [工作状态](work/STATE.md)记录当前可复用的结果、编译范围和接续点。正式工程在 [output/](output/)。
 
@@ -19,7 +21,7 @@
 
 ## 证明推进
 
-围绕目标定理补齐关键缺口，复用适用的证明和库。开始大型实现前，先查找已有的形式化结果，核对其实际声明、假设、版本、许可和公理。日常采用增量构建、复用编译结果；额外检查围绕具体问题展开，解决后继续推进证明。
+围绕目标定理补齐关键缺口，复用适用的证明和库。开始大型实现前，先查找已有的形式化结果，核对其实际声明、假设、版本、许可和公理。日常采用增量构建、复用编译结果。额外检查围绕具体问题展开，解决后继续推进证明。
 
 禁用附加公理和占位证明，解答不导入含占位的 Challenge。将未完成的 Lean 草稿、辅助程序和必要数据保存在持久的 `draft/` 中。在 [work/STATE.md](work/STATE.md) 记录当前进展、剩余条件和材料用途。目标或工作方式发生变化时，同步修订对应说明。
 

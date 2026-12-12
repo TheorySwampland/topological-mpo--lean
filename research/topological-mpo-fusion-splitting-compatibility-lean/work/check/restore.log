@@ -1,0 +1,33 @@
+2026-12-12T02:50:16Z
+19 inputs and 30 build/source/license files match their digests.
+Exact statement header and definitions. 16 local modules including the definition.
+Recorded audits match. Both macOS Comparator reports accepted, sandboxed=false.
+Lake overrides verified for 9 packages.
+19 inputs and 30 build/source/license files match their digests.
+Exact statement header and definitions. 16 local modules including the definition.
+Recorded audits match. Both macOS Comparator reports accepted, sandboxed=false.
+Lake overrides verified for 9 packages.
+✔ [5516/5528] Built ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.Definition (2.9s)
+✔ [5522/5530] Built MPO.Trace (4.5s)
+✔ [5524/5530] Built MPO.Word (3.5s)
+✔ [5526/5530] Built MPO.Compression (4.5s)
+✔ [5528/5556] Built MPO.Character (4.9s)
+✔ [5665/5695] Built MPO.Product.Block (3.0s)
+✔ [5669/5695] Built MPO.Blocking (2.4s)
+✔ [5677/5695] Built MPO.Product (3.1s)
+✔ [5679/5695] Built MPO.Metric.Perron (4.9s)
+✔ [5681/5695] Built MPO.Stationary (15s)
+✔ [5682/5695] Built MPO.Metric.Boundary (3.3s)
+✔ [5685/5695] Built MPO.Metric (1.8s)
+✔ [5686/5695] Built MPO.Cut (2.1s)
+✔ [5689/5695] Built MPO.Injectivity (1.7s)
+✔ [5691/5695] Built MPO.Fusion (2.2s)
+✔ [5693/5695] Built Solution (1.5s)
+Build completed successfully (5695 jobs).
+Main audit reproduced byte for byte
+✔ [6337/6368] Built MPO.Endpoint (3.3s)
+✔ [6364/6368] Built MPO.Channel (3.2s)
+✔ [6366/6368] Built MPO (2.1s)
+Build completed successfully (6368 jobs).
+Supplement audit reproduced byte for byte
+2026-12-12T02:52:07Z
