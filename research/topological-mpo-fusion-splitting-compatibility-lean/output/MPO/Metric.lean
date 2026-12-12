@@ -109,4 +109,3 @@ theorem metric {P V W : Type} [Fintype P] [DecidableEq P] [Nonempty P]
   exact ⟨Units.mk0 _ hl.ne', Units.mk0 _ hr.ne', Units.mk0 _ hl.ne', Units.mk0 _ hr.ne', h⟩
 
 end ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO
-

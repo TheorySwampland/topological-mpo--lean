@@ -15,3 +15,8 @@
 * 边界论证新增 399 行，`MPO.Metric.Perron`、`MPO.Metric.Boundary`、`MPO.Metric` 均通过。转移方程给出带权交换子的平方和为零，利用单射通道的满张成得到 Perron 射线，再保留未收缩指标。四式可取两对相同的严格正常数。
 * 同时移植 TauCeti 迹判同，`MPO.Trace` 新增 324 行。上述七个模块的主要定理只依赖 `propext`、`Classical.choice`、`Quot.sound`。首次单独构建 Challenge 目标，仅原始占位有预期警告。
 * `MPO.Compression` 和 `MPO.Cut` 另增 307 行通过增量编译。先投影到像空间之和，再沿其与公共核的交投影。利用 QICLean 的幂等分解得到分裂映射，推得正定平稳形式和所有正词的迹。接续需证明约化族完全可约、完成正词判同、满张成和最终装配。
+
+## 2026-12-12 02:29–02:35
+
+* 词代数、正迹判同、完全可约性和单射性增量通过。`MPO.Word`、`MPO.Character`、`MPO.Stationary`、`MPO.Injectivity` 共 799 行。用正词张成的理想在半单模的有限基元组上实现恒等作用。右平稳矩阵取正平方根，在约化虚拟空间上变换基底并保留原转移特征值。由迹一和展平单射推得非空性。
+* `MPO.Fusion` 和 `Solution` 共 164 行；去掉 `MPO.Metric` 末尾空行 1 行。工程现有解答源码 2344 行，另有 116 行锁定定义。[实编与公理检查](check/axiom.log)显示 `fusion_splitting_compatibility` 的见证为 2。核查脚本 `Audit.lean` 已改正打印格式选项，重跑通过。尚需完成 Comparator 重放、来源记录与恢复说明。

@@ -1,0 +1,18 @@
+QICLean at https://github.com/LionSR/QICLean/tree/3dd75e7331b4fd7d5473d3ab213692556afd15a6
+TNLean at https://github.com/LionSR/TNLean/tree/4be0153a42371d519310898e7af23385dd84d729
+Lean v4.37.0-rc2 with Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc
+Apache-2.0, copyright (c) 2026 QICLean contributors, Sirui Lu and TNLean contributors.
+
+Whole-file SHA-256 and ranges consulted for output/MPO/Word.lean and output/MPO/Character.lean
+c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  LICENSE (both)
+a5e705abd9cf831a3d2dfb843ee5d55597fd018218d7cbad19a057630ca8d62f  QICLean/Spectral/Eigenvalue/WordAlgebra.lean  75–107, 122–168, 521–556
+147e75e620faf5eb8faf4caef6308dd01b9643a215b99538843f037f65abc334  TNLean/MPS/FundamentalTheorem/WordModule/WordModule.lean  38–138
+1b6cff5daf51d886560d694fdbde0b12076cb7b69877a4f8efd5d4cfb14d78f2  TNLean/MPS/FundamentalTheorem/WordModule/GaugeWordModule.lean  55–61, 179–205
+c97f5d96de24e64dedfa62287efd567f446360cd0ea4ff2f0ce8d154bb380690  TNLean/MPS/FundamentalTheorem/Compression/StationarySplitting.lean  36–96
+
+Word.lean transplants the augmentation and trace character proofs. It generalizes
+the representation to arbitrary alphabets and finite bond coordinates, uses the
+letter span for simplicity and transports prescribed invariant complements.
+Character.lean supplies the positive identity and proves the simultaneous
+decomposition by labels, using the coordinate conversion from GaugeWordModule
+for rectangular maps. The port runs with the Atlas lock and Mathlib alone.

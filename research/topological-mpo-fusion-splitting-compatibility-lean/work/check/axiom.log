@@ -1,0 +1,122 @@
+fusion_splitting_compatibility : ∀ (d x y m : ℕ) (dim : Fin (m + 1) → ℕ) (X : InjectiveTensor (Fin d) (Fin x))
+  (Y : InjectiveTensor (Fin d) (Fin y)) (Z : (z : Fin (m + 1)) → InjectiveTensor (Fin d) (Fin (dim z))),
+  Topological X →
+    Topological Y →
+      (∀ (n : ℕ),
+          0 < n →
+            ∀ (i j : Fin n → Fin d),
+              (block (stack X.tensor Y.tensor) n i j).trace = ∑ z, (block (Z z).tensor n i j).trace) →
+        ∃ b,
+          0 < b ∧
+            ∃ f g,
+              Compatible (block (stack X.tensor Y.tensor) b) (fun z => block (Z z).tensor b)
+                (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.leftBoundary Y.leftBoundary)
+                (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.rightBoundary Y.rightBoundary)
+                (fun z => (Z z).leftBoundary) (fun z => (Z z).rightBoundary) f g
+theorem ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.fusion_splitting_compatibility : ∀
+  (d x y m : ℕ) (dim : Fin (m + 1) → ℕ) (X : InjectiveTensor (Fin d) (Fin x)) (Y : InjectiveTensor (Fin d) (Fin y))
+  (Z : (z : Fin (m + 1)) → InjectiveTensor (Fin d) (Fin (dim z))),
+  Topological X →
+    Topological Y →
+      (∀ (n : ℕ),
+          0 < n →
+            ∀ (i j : Fin n → Fin d),
+              (block (stack X.tensor Y.tensor) n i j).trace = ∑ z, (block (Z z).tensor n i j).trace) →
+        ∃ b,
+          0 < b ∧
+            ∃ f g,
+              Compatible (block (stack X.tensor Y.tensor) b) (fun z => block (Z z).tensor b)
+                (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.leftBoundary Y.leftBoundary)
+                (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.rightBoundary Y.rightBoundary)
+                (fun z => (Z z).leftBoundary) (fun z => (Z z).rightBoundary) f g :=
+fun d x y m dim X Y Z hX hY periodic =>
+  Exists.intro 2 ⟨of_decide_eq_true (id (Eq.refl true)), MPO.compatible_two X Y Z hX hY periodic⟩
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.fusion_splitting_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@MPO.compatible_two : ∀ {P V S : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype S] {dim : S → ℕ}
+  {W : Type} [inst_3 : Fintype W] [inst_4 : DecidableEq W] [inst_5 : Fintype P] [inst_6 : DecidableEq P]
+  (X : InjectiveTensor P V) (Y : InjectiveTensor P W) (Z : (z : S) → InjectiveTensor P (Fin (dim z))),
+  Topological X →
+    Topological Y →
+      (∀ (n : ℕ),
+          0 < n →
+            ∀ (i j : Fin n → P),
+              (block (stack X.tensor Y.tensor) n i j).trace = ∑ z, (block (Z z).tensor n i j).trace) →
+        ∃ f g,
+          Compatible (block (stack X.tensor Y.tensor) 2) (fun z => block (Z z).tensor 2)
+            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.leftBoundary Y.leftBoundary)
+            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.rightBoundary Y.rightBoundary) (fun z => (Z z).leftBoundary)
+            (fun z => (Z z).rightBoundary) f g
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.compatible_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.block_stack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.periodic_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.perron_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.stack_detaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.span_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.factor_idempotent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.exists_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.Cut.insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.Cut.trace_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.Cut.stationary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.kernel_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.stationary_commutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.stationary_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.trace_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.positive_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.positive_trace_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.split_letters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.fusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.Metric.perron_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.Metric.boundary_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.metric_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.metric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
