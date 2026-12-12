@@ -1,6 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"/../output
+mkdir -p ../draft/cache
 export LEAN_NUM_THREADS=1
 exec uv run --no-project python -c 'import fcntl,os,sys
 fd=os.open("../draft/cache/lean.lock",os.O_CREAT|os.O_WRONLY,0o600)

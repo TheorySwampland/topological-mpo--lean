@@ -1,0 +1,5 @@
+# Source license
+
+* [TNLean and QICLean](TNLean-QICLean) have identical Apache-2.0 texts at [TNLean 4be0153a](https://github.com/LionSR/TNLean/tree/4be0153a42371d519310898e7af23385dd84d729) and [QICLean 3dd75e73](https://github.com/LionSR/QICLean/tree/3dd75e7331b4fd7d5473d3ab213692556afd15a6). The adapted code retains its copyright notices in the Lean sources.
+* [TauCeti and Mathlib](TauCeti-Mathlib) have identical Apache-2.0 texts at [TauCeti d91980bd](https://github.com/TauCetiProject/TauCeti/tree/d91980bdc255e6e50506be147ad9bcb88eb9fcc0) and [Mathlib 31ce06ea](https://github.com/leanprover-community/mathlib4/tree/31ce06eaadf4a200c0e1407c5f10953cf606b8f8). The excerpts from TauCeti are identified in [the port record](../provenance/TauCeti).
+* The external packages installed by Lake retain their respective licenses. The original problem and local manuscript are included under the Owner's research instructions. Neither local repository specifies a general redistribution license at the supplied revision. No new license is assigned to the Owner's source or the archival inputs.

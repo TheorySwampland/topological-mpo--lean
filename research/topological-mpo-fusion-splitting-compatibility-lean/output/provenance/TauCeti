@@ -1,0 +1,37 @@
+TauCeti at https://github.com/TauCetiProject/TauCeti/tree/d91980bdc255e6e50506be147ad9bcb88eb9fcc0
+Lean v4.36.0 with Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Apache-2.0, copyright (c) 2026 The Tau Ceti contributors.
+
+Whole-file SHA-256 and ranges consulted for output/MPO/Trace.lean
+b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1  LICENSE
+8f39e3a5cf7acb8d65af00ee9b8dbc69eb6d6e59e382e92ce6072eb6d4565dbd  TauCeti/Data/Fintype/BigOperators.lean  59–65
+28bb68d67994bf36e10189cc80bba453ffcce01e465cda890dde56726f433372  TauCeti/LinearAlgebra/Trace/Pi.lean  33–63
+2b3c329bdca5df9eafd2ba342262533213b11700299cb59dfbcea9e959705283  TauCeti/RingTheory/SimpleModule/Basic.lean  68–77
+b1da68679c5ccd2aa7f2f849153d38bb6fa249a2d86a69233ae17086988a3fca  TauCeti/RingTheory/SimpleModule/Isotypic.lean  204–276
+98cc02d9ab00109db72e62ff43dbab1e241ff430ed32ff7bae96b49abe8ebd43  TauCeti/RingTheory/Semisimple/Multiplicity.lean  417–456
+c6a337473e9abdd6e77a4971b2a39121ba174ef82ac61db22d422ce2554fa610  TauCeti/RingTheory/Semisimple/Trace/Basic.lean  56–164
+
+The product instance became semisimple_prod, an explicit theorem.
+The isotypic projection and trace computation use the original proofs.
+match_factors works directly on the two families of simple submodules.
+This replaces the Jordan–Hölder dependency and preserves multiplicities.
+trace_iso specializes the resulting characteristic-zero argument to ℂ.
+
+QICLean at https://github.com/LionSR/QICLean/tree/3dd75e7331b4fd7d5473d3ab213692556afd15a6
+TNLean at https://github.com/LionSR/TNLean/tree/4be0153a42371d519310898e7af23385dd84d729
+Lean v4.37.0-rc2 with Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc
+Apache-2.0, copyright (c) 2026 QICLean contributors, Sirui Lu and TNLean contributors.
+
+Whole-file SHA-256 and ranges consulted for output/MPO/Word.lean and output/MPO/Character.lean
+c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4  LICENSE (both)
+a5e705abd9cf831a3d2dfb843ee5d55597fd018218d7cbad19a057630ca8d62f  QICLean/Spectral/Eigenvalue/WordAlgebra.lean  75–107, 122–168, 521–556
+147e75e620faf5eb8faf4caef6308dd01b9643a215b99538843f037f65abc334  TNLean/MPS/FundamentalTheorem/WordModule/WordModule.lean  38–138
+1b6cff5daf51d886560d694fdbde0b12076cb7b69877a4f8efd5d4cfb14d78f2  TNLean/MPS/FundamentalTheorem/WordModule/GaugeWordModule.lean  55–61, 179–205
+c97f5d96de24e64dedfa62287efd567f446360cd0ea4ff2f0ce8d154bb380690  TNLean/MPS/FundamentalTheorem/Compression/StationarySplitting.lean  36–96
+
+Word.lean transplants the augmentation and trace character proofs. It generalizes
+the representation to arbitrary alphabets and finite bond coordinates, uses the
+letter span for simplicity and transports prescribed invariant complements.
+Character.lean supplies the positive identity and proves the simultaneous
+decomposition by labels, using the coordinate conversion from GaugeWordModule
+for rectangular maps. The port runs with the Atlas lock and Mathlib alone.
