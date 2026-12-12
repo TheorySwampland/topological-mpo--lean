@@ -1,0 +1,25 @@
+source 0aec72d8eed3a5860091e50226f292057b75487d
+2026-12-12T02:38:02Z
+Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+LEAN_NUM_THREADS=1
+✔ [5514/5530] Built ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.Definition (6.6s)
+✔ [5522/5530] Built MPO.Trace (1.5s)
+✔ [5524/5530] Built MPO.Word (1.2s)
+✔ [5526/5530] Built MPO.Compression (1.3s)
+✔ [5528/5546] Built MPO.Character (1.3s)
+✔ [5666/5695] Built MPO.Product.Block (1.1s)
+✔ [5669/5695] Built MPO.Blocking (992ms)
+✔ [5677/5695] Built MPO.Product (1.1s)
+✔ [5679/5695] Built MPO.Metric.Perron (998ms)
+✔ [5681/5695] Built MPO.Stationary (4.9s)
+✔ [5682/5695] Built MPO.Metric.Boundary (1.0s)
+✔ [5685/5695] Built MPO.Metric (943ms)
+✔ [5686/5695] Built MPO.Cut (979ms)
+✔ [5689/5695] Built MPO.Injectivity (1.0s)
+✔ [5691/5695] Built MPO.Fusion (1.2s)
+✔ [5693/5695] Built Solution (942ms)
+Build completed successfully (5695 jobs).
+Identical audit output
+2026-12-12T02:38:48Z
+2026-12-12T02:43:04Z

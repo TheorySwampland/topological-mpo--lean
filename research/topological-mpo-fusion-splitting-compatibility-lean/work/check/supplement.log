@@ -1,0 +1,54 @@
+@endpoint_two : ∀ {P Xb Yb S : Type} [inst : Fintype P] [inst_1 : DecidableEq P] [inst_2 : Fintype Xb]
+  [inst_3 : DecidableEq Xb] [inst_4 : Fintype Yb] [inst_5 : DecidableEq Yb] [inst_6 : Fintype S] {dim : S → ℕ}
+  (X : InjectiveTensor P Xb) (Y : InjectiveTensor P Yb) (Z : (z : S) → InjectiveTensor P (Fin (dim z))),
+  Topological X →
+    Topological Y →
+      ∀ (f : (z : S) → Matrix (Fin (dim z)) (Xb × Yb) ℂ) (g : (z : S) → Matrix (Xb × Yb) (Fin (dim z)) ℂ),
+        Compatible (block (stack X.tensor Y.tensor) 2) (fun z => block (Z z).tensor 2)
+            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.leftBoundary Y.leftBoundary)
+            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.rightBoundary Y.rightBoundary) (fun z => (Z z).leftBoundary)
+            (fun z => (Z z).rightBoundary) f g →
+          ∀ (z : S),
+            have C := block (stack X.tensor Y.tensor) 2;
+            have B := block (Z z).tensor 2;
+            have L := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.leftBoundary Y.leftBoundary;
+            have R := Matrix.kroneckerMap (fun x1 x2 => x1 * x2) X.rightBoundary Y.rightBoundary;
+            have D := ↑(Fintype.card (Fin 2 → P));
+            have a := ((f z * ∑ j, fromLeft C j j L) * (f z)ᴴ).trace / D;
+            have b := (((g z)ᴴ * ∑ j, fromRight C j j R) * g z).trace / D;
+            ∑ j, fromLeft B j j (Z z).leftBoundary = D • (Z z).leftBoundary ∧
+              ∑ j, fromRight B j j (Z z).rightBoundary = D • (Z z).rightBoundary ∧
+                0 < a ∧
+                  0 < b ∧
+                    ∀ (j k : Fin 2 → P),
+                      f z * fromLeft C j k L * (f z)ᴴ = a • fromLeft B j k (Z z).leftBoundary ∧
+                        (g z)ᴴ * fromRight C j k R * g z = b • fromRight B j k (Z z).rightBoundary ∧
+                          f z * fromLeft (Function.swap C) j k L * (f z)ᴴ =
+                              a • fromLeft (Function.swap B) j k (Z z).leftBoundary ∧
+                            (g z)ᴴ * fromRight (Function.swap C) j k R * g z =
+                              b • fromRight (Function.swap B) j k (Z z).rightBoundary
+@channel_topological_two : ∀ {P V W : Type} [inst : Fintype P] [inst_1 : Fintype V] [inst_2 : Fintype W]
+  [inst_3 : DecidableEq P] {S : Type} [inst_4 : Fintype S] [inst_5 : DecidableEq V] [inst_6 : DecidableEq W]
+  {dim : S → ℕ} (X : InjectiveTensor P V) (Y : InjectiveTensor P W) (Z : (z : S) → InjectiveTensor P (Fin (dim z))),
+  Topological X →
+    Topological Y →
+      (∀ (n : ℕ),
+          0 < n →
+            ∀ (i j : Fin n → P),
+              (block (stack X.tensor Y.tensor) n i j).trace = ∑ z, (block (Z z).tensor n i j).trace) →
+        ∀ (z : S), Topological (pairChannel (Z z))
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.pair_perron' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.pairChannel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.channel_detaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.channel_topological_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResearchAtlas.Atlas0111TopologicalMpoFusionSplittingCompatibility.MPO.endpoint_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

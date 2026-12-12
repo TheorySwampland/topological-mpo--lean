@@ -1,0 +1,23 @@
+Upstream excerpts in the Atlas 111 proof, in addition to those indexed in Word.
+All changes are built from the checked-in Lean source. Whole-file digests below refer to upstream.
+
+https://github.com/LionSR/TNLean/tree/4be0153a42371d519310898e7af23385dd84d729
+5cfe8ab115892514c44650464a74236e9e22dc03207bc63c8ed47ddb168cd12d  TNLean/MPS/Operator/Product/OperatorProduct.lean  176–206  →  MPO/Product/Block.lean
+d3fdc000f9013aa038a32bd3248305291e98f8472bdb1c29c1fc15a9af4fe591  TNLean/MPS/Tensor/GroundSpace/PeriodicBoundaryReduction.lean  63–78  →  MPO/Metric/Perron.lean
+ee75aaa8849852a66b9d171c36c22ed4ad511106d815b8f4c309119313403e68  TNLean/MPS/CanonicalForm/NormalBlocks/FaithfulStationaryClosure.lean  34–101  →  MPO/Stationary.lean
+c97f5d96de24e64dedfa62287efd567f446360cd0ea4ff2f0ce8d154bb380690  TNLean/MPS/FundamentalTheorem/Compression/StationarySplitting.lean  36–96  →  MPO/Stationary.lean
+
+https://github.com/LionSR/QICLean/tree/3dd75e7331b4fd7d5473d3ab213692556afd15a6
+f7761c85b86ca2d6cd44efc0d08b3954034909f2497dfdfa293da9e0fa4b01c9  QICLean/Kraus/Blocking.lean  56–60  →  MPO/Blocking.lean
+01516dfb0e4c6b0f338294bac6f46baaa3aea3344b23f63308fbdf65b68cd85c  QICLean/Channel/KrausMap/KrausAction.lean  34–36, 109–124  →  MPO/Metric/Perron.lean
+73c863f73872dcfaa82edb0ad3da80dd9f6b1acbbdb406f56d454bc681e032fc  QICLean/Channel/Irreducible/PerronFrobenius.lean  179–192  →  MPO/Metric/Perron.lean
+3279b63b7adf94ea106c701479e258ddaaf7e194d8e0eeccb1711f78b1f017af  QICLean/Algebra/MatrixAlgebra/MatrixUnitFactorization.lean  58–94  →  MPO/Compression.lean
+9ad5ca479f7fc05dfad7b2e18014c4f5695b2e8cf690a81b4b258a5199e2841b  QICLean/Algebra/Matrix/MatrixTracePairing.lean  203–239  →  MPO/Injectivity.lean
+bed6370b5589ddb77a19001ac03c62b01b4f33c5d6fb3a3a3792fd06c07aabd1  QICLean/Algebra/Matrix/TraceFormDuality.lean  40–70  →  MPO/Injectivity.lean
+1dd522ba856aec91b28e7da958bd18da959d6e81978040fae1d823244437bf6a  QICLean/Analysis/Projection/MatrixStarProjection.lean  34–55  →  MPO/Stationary.lean
+8c5ab679bc8453405557fd6769fb431c6207bad48c499a62fde3ffb8d8b718f7  QICLean/Analysis/FunctionalCalculus/MatrixSqrt.lean  101–115  →  MPO/Stationary.lean
+68fc00bdc61a921c460a2a32cce55dfc99283c236b58ff834df6ce838b259e97  QICLean/Channel/KrausMap/KrausGauge.lean  50–119  →  MPO/Stationary.lean
+
+Local changes are identified in the corresponding module headers.
+The common transfer eigenvalue is retained in Stationary.lean.
+Projection and trace arguments are independent of a global star-closure hypothesis.
