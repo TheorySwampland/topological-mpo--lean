@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"/../output
+export LEAN_NUM_THREADS=1
+exec uv run --no-project python -c 'import fcntl,os,sys
+fd=os.open("../draft/cache/lean.lock",os.O_CREAT|os.O_WRONLY,0o600)
+fcntl.flock(fd,fcntl.LOCK_EX)
+os.set_inheritable(fd,True)
+os.execvp(sys.argv[1],sys.argv[1:])' "$@"

@@ -1,0 +1,7 @@
+formalization = { value = "Drafted" }
+
+[[statement]]
+name = "Main"
+declaration = "fusion_splitting_compatibility"
+literature = { value = "Proposed proof", note = "The Atlas audit recorded the assertion as open on October 26. A November 1 research draft claims it with two-site blocking and marks the result as pending independent review.", ref = ["https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/111-topological-mpo-fusion-splitting-compatibility.md", "https://github.com/ACACIA0047/topological-mpo/blob/8af373eadb583ed66d90e9fcee43347192222895/research/topological-mpo-fusion-splitting-compatibility/output/proof.md"], date = 2026-11-26 }
+lean_proof = { value = "Partial upstream", note = "TNLean proves finite MPO word, adjoint and transfer-map identities. Its zipper uniqueness theorem assumes zipper decompositions. No Lean construction of this simultaneous family from the periodic identity was identified.", ref = ["https://github.com/LionSR/TNLean/blob/b91acacbffee060dc94ccad4e54005343b4f4a36/TNLean/MPS/Operator/Defs.lean", "https://github.com/LionSR/TNLean/blob/b91acacbffee060dc94ccad4e54005343b4f4a36/TNLean/MPS/Operator/Fusion/ZipperUniqueness.lean"], date = 2026-11-26 }

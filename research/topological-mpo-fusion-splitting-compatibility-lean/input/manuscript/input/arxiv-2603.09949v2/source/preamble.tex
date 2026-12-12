@@ -1,0 +1,319 @@
+\usepackage[a4paper, margin=1in]{geometry}
+% math
+\usepackage{amsmath, amssymb, amsthm, stmaryrd, bbold,mathtools, mathrsfs}
+\usepackage{extarrows}
+\usepackage{graphicx}
+% plot
+\usepackage{tikz, pgfplots,tikz-cd}
+\usetikzlibrary{calc, decorations.markings, decorations.pathmorphing,shapes}
+% table
+\usepackage{diagbox}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{tabularray}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{ragged2e}
+% link
+\usepackage[colorlinks, citecolor=YaleBlue, linkcolor=YaleBlue, urlcolor=YaleBlue, breaklinks=true]{hyperref}
+\usepackage{enumitem,xcolor}
+% others
+\usepackage[acronym]{glossaries}
+\usepackage{mdframed}
+\usepackage{lineno}
+\allowdisplaybreaks[4]
+\pgfplotsset{compat=1.18}
+\usepackage{makecell}
+\usepackage{setspace}
+\usepackage{bibentry}
+\usepackage{hyperref}
+\nobibliography*
+
+% --- FONT STUFF ---
+%\usepackage{newpxtext}
+%\usepackage[T1]{fontenc}
+
+% --- Foornote ---
+\renewcommand{\footnotesize}{\small}
+\setlength{\footnotesep}{15pt}
+\renewcommand{\footnoterule}{%
+  \kern-3pt
+  \hrule width 2in height 0.4pt
+  \kern 0pt
+}
+% ---Epigraph---
+\usepackage{epigraph}
+\setlength\epigraphwidth{0.7\textwidth}
+\setlength\epigraphrule{0pt} % no rule under the quote
+\renewcommand{\epigraphsize}{\normalsize\linespread{1.3}\selectfont}
+%%Blues
+\definecolor{YaleBlue} {HTML}{00356b}
+%\definecolor{YaleMidBlue} {HTML}{286dc0}
+%\definecolor{YaleLightBlue} {HTML}{63aaff}
+
+\definecolor{YaleMidBlue} {HTML}{286dc0}
+\definecolor{YaleLightBlue} {HTML}{e5f0fd}
+\definecolor{YaleMidGrey} {HTML}{b2b2b2}
+\definecolor{YaleLightGrey} {HTML}{fcfcfc}
+
+%%Green
+\definecolor{ao}{rgb}{117, 15, 109}
+
+%%Greys
+\definecolor{YaleBlack} {HTML}{222222}
+\definecolor{YaleDarkGrey} {HTML}{4a4a4a}
+%\definecolor{YaleMidGrey} {HTML}{978d85}
+%\definecolor{YaleLightGrey} {HTML}{dddddd}
+\definecolor{YaleWhite} {HTML}{f9f9f9}
+\definecolor{YaleLightGreen}{HTML}{AFB896}
+%%Accents
+\definecolor{YaleGreen} {HTML}{5f712d}
+\definecolor{YaleOrange} {HTML}{bd5319}
+
+\newcommand{\spd}[1]{(#1+1)d}
+\newcommand{\mb}[1]{\mathbf{#1}}
+
+%% Note
+\newcommand{\XY}[1]{\textcolor{YaleMidBlue}{[#1]}}
+
+
+
+% --- Theorem
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem{convention}{Convention}
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{example}{Example}
+
+% --- Macros ---
+
+%% Fields
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\M}{\mathbb{M}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\LL}{\mathbb{L}}
+
+%% Category cal
+\newcommand{\cA}{ {\cal A} } 
+\newcommand{\cB}{ {\cal B} }
+\newcommand{\cC}{ {\cal C} } 
+\newcommand{\cD}{ {\cal D} } 
+\newcommand{\cE}{ {\cal E} } 
+\newcommand{\cF}{ {\cal F} } 
+\newcommand{\cG}{ {\cal G} } 
+\newcommand{\cH}{ {\cal H} } 
+\newcommand{\cI}{{\cal I}}
+\newcommand{\cJ}{{\cal J}}
+\newcommand{\cK}{ {\cal K} } 
+\newcommand{\cL}{ {\cal L} } 
+\newcommand{\cM}{ {\cal M} } 
+\newcommand{\cN}{ {\cal N} } 
+\newcommand{\cO}{\mathcal{O}} 
+\newcommand{\cP}{ {\cal P} } 
+\newcommand{\cQ}{ {\cal Q} } 
+\newcommand{\cR}{ {\cal R} } 
+\newcommand{\cS}{ {\cal S} } 
+\newcommand{\cT}{ {\cal T} } 
+\newcommand{\cU}{ {\cal U} } 
+\newcommand{\cV}{ {\cal V} } 
+\newcommand{\cW}{ {\cal W} } 
+\newcommand{\cX}{ {\cal X} } 
+\newcommand{\cY}{ {\cal Y} } 
+\newcommand{\cZ}{ {\cal Z} }
+
+%% eucal
+\newcommand{\eA}{\eucal{A}}
+\newcommand{\eB}{\eucal{B}}
+\newcommand{\eC}{\eucal{C}}
+\newcommand{\eD}{\eucal{D}}
+\newcommand{\eE}{\eucal{E}}
+\newcommand{\eF}{\eucal{F}}
+\newcommand{\eG}{\eucal{G}}
+\newcommand{\eH}{\eucal{H}}
+\newcommand{\eI}{\eucal{I}}
+\newcommand{\eJ}{\eucal{J}}
+\newcommand{\eK}{\eucal{K}}
+\newcommand{\eL}{\eucal{L}}
+\newcommand{\eM}{\eucal{M}}
+\newcommand{\eN}{\eucal{N}}
+\newcommand{\eO}{\eucal{O}}
+\newcommand{\eP}{\eucal{P}}
+\newcommand{\eQ}{\eucal{Q}}
+\newcommand{\eR}{\eucal{R}}
+\newcommand{\eS}{\eucal{S}}
+\newcommand{\eT}{\eucal{T}}
+\newcommand{\eU}{\eucal{U}}
+\newcommand{\eV}{\eucal{V}}
+\newcommand{\eW}{\eucal{W}}
+\newcommand{\eX}{\eucal{X}}
+\newcommand{\eY}{\eucal{Y}}
+\newcommand{\eZ}{\eucal{Z}}
+
+%% sf
+\newcommand{\sA}{ {\mathsf A} } 
+\newcommand{\sB}{ {\mathsf B} }
+\newcommand{\sC}{ {\mathsf C} } 
+\newcommand{\sD}{ {\mathsf D} } 
+\newcommand{\sE}{ {\mathsf E} } 
+\newcommand{\sF}{ {\mathsf F} } 
+\newcommand{\sG}{ {\mathsf G} } 
+\newcommand{\sH}{ {\mathsf H} } 
+\newcommand{\sI}{{\mathsf I}}
+\newcommand{\sJ}{{\mathsf J}}
+\newcommand{\sK}{ {\mathsf K} } 
+\newcommand{\sL}{ {\mathsf L} } 
+\newcommand{\sM}{ {\mathsf M} } 
+\newcommand{\sN}{ {\mathsf N} } 
+\newcommand{\sO}{ {\mathsf O} } 
+\newcommand{\sP}{ {\mathsf P} } 
+\newcommand{\sQ}{ {\mathsf Q} } 
+\newcommand{\sR}{ {\mathsf R} } 
+\newcommand{\sS}{ {\mathsf S} } 
+\newcommand{\sT}{ {\mathsf T} } 
+\newcommand{\sU}{ {\mathsf U} } 
+\newcommand{\sV}{ {\mathsf V} } 
+\newcommand{\sW}{ {\mathsf W} } 
+\newcommand{\sX}{ {\mathsf X} } 
+\newcommand{\sY}{ {\mathsf Y} } 
+\newcommand{\sZ}{ {\mathsf Z} }
+
+%% frak
+\newcommand{\fC}{\mathfrak{C}}
+\newcommand{\fD}{\mathfrak{D}}
+\newcommand{\fA}{\mathfrak{A}}
+\newcommand{\fB}{\mathfrak{B}}
+\newcommand{\fS}{\mathfrak{S}}
+\newcommand{\fZ}{\mathfrak{Z}}
+
+%% Category bf
+\newcommand{\BB}{\mathbf{B}}
+\newcommand{\Bm}{\mathbf{m}} 
+\newcommand{\Bn}{\mathbf{n}} 
+\newcommand{\Br}{\mathbf{r}} 
+\newcommand{\Bs}{\mathbf{s}} 
+\newcommand{\Bt}{\mathbf{t}} 
+\newcommand{\Bu}{\mathbf{u}} 
+\newcommand{\Bv}{\mathbf{v}} 
+\newcommand{\Bw}{\mathbf{w}} 
+\newcommand{\Bp}{\mathbf{p}}
+\newcommand{\BI}{\mathbf{I}}
+\newcommand{\Ve}{\mathsf{Vec}}
+\newcommand{\sVec}{\mathsf{sVec}}
+\newcommand{\Hilb}{\mathsf{Hilb}}
+\newcommand{\sHilb}{\mathsf{sHilb}}
+\newcommand{\ssHilb}{\underline{\mathbf{sHilb}}}
+\newcommand{\Grp}{\mathbf{Grp}}
+\newcommand{\Ab}{\mathbf{Ab}}
+\newcommand{\Is}{\mathbf{Is}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\zero}{\mathbf{0}}
+\newcommand{\Ising}{\mathsf{Ising}}
+
+%% Category rm
+%\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\tTr}{\mathrm{tTr}}
+%\newcommand{\ev}{\mathrm{ev}}
+%\newcommand{\coev}{\mathrm{coev}}
+\newcommand{\Ob}{\mathop\mathrm{Ob}}
+\newcommand{\Hom}{\mathrm{Hom}}
+%\newcommand{\End}{\mathrm{End}}
+\newcommand{\DHR}{\mathrm{DHR}}
+\newcommand{\categoricalEnd}{{\mathsf{End}}}
+\newcommand{\Aut}{\mathrm{Aut}}
+\newcommand{\Fun}{\mathsf{Fun}}
+\newcommand{\rev}{\mathrm{rev}}
+\newcommand{\Pen}{\mathrm{Pen}}
+\newcommand{\Nat}{\mathrm{Nat}}
+\newcommand{\Rep}{\mathsf{Rep}}
+\newcommand{\sRep}{\mathop\mathrm{sRep}}
+\newcommand{\Mod}{\mathrm{Mod}}
+\newcommand{\RMod}{\mathrm{RMod}}
+\newcommand{\LMod}{\mathrm{LMod}}
+\newcommand{\BMod}{\mathrm{BMod}}
+\newcommand{\Bimod}{\mathrm{Bimod}}
+\newcommand{\Free}{\mathrm{Free}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\im}{\mathrm{Im}}
+\newcommand{\TY}{\mathrm{TY}}
+\newcommand{\Irr}{\mathrm{Irr}}
+\newcommand{\Idem}{\mathrm{Idem}}
+\newcommand{\B}{\mathrm{B}}
+\newcommand{\chargef}{\mathsf{fgt}}
+\newcommand{\Res}{\mathrm{Res}}
+\newcommand{\Ind}{\mathrm{Ind}}
+\newcommand{\red}[1]{{\color{red}#1}}
+\newcommand{\Corr}{\mathrm{Corr}}
+\newcommand{\CCorr}{\mathbf{Corr}}
+
+
+%% Mathematical operators
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\xt}{\times}
+\newcommand{\ot}[1][]{\underset{#1}{\otimes}}
+\newcommand{\op}[1][]{\underset{#1}{\oplus}}
+\newcommand{\oop}{\bigoplus}
+\newcommand{\oot}{\bigotimes}
+\newcommand{\rt}[1][]{\underset{#1}{\triangleright}}
+\newcommand{\lt}[1][]{\underset{#1}{\triangleleft}}
+\newcommand{\bt}[1][]{\underset{#1}{\boxtimes}}
+\newcommand{\ar}{\rightarrow}
+\newcommand{\Ar}{\Rightarrow}
+\newcommand{\inj}{\hookrightarrow}
+\newcommand{\sur}{\twoheadrightarrow}
+\newcommand{\cen}[2]{{#1}^\mathrm{cen}_{#2}}
+\newcommand{\Cp}{\Sigma}
+\newcommand{\cond}{\mathrel{\,\hspace{.75ex}\joinrel\rhook\joinrel\hspace{-.75ex}\joinrel\rightarrow}}
+\newcommand{\Cond}{\mathrel{\,\joinrel\raisebox{0.25ex}{$\rhook$}\joinrel\hspace{-1ex}\joinrel\Rightarrow}}
+\DeclareMathOperator*{\ott}{\otimes}
+\DeclareMathOperator*{\btt}{\boxtimes}
+
+
+%% Brackets
+\newcommand{\la}{\langle} 
+\newcommand{\ra}{\rangle}
+\newcommand{\sym}{\mathrm{sym}}
+\newcommand{\scr}{\mathrm{scr}}
+\newcommand{\bl}[1]{{\hat{#1}}}
+\newcommand{\fgt}{\mathrm{fgt}}
+\newcommand{\spann}{\mathrm{span}}
+
+\newcommand{\nl}[1]{node[left]{$#1$}}
+\newcommand{\nr}[1]{node[right]{$#1$}}
+\newcommand{\nd}[1]{node[below]{$#1$}}
+\newcommand{\nup}[1]{node[above]{$#1$}}
+\newcommand{\nld}[1]{node[below left]{$#1$}}
+\newcommand{\nru}[1]{node[above right]{$#1$}}
+\newcommand{\nlu}[1]{node[above left]{$#1$}}
+
+%%other
+\newcommand\xxoverset[3]{%
+  \resizebox{#1+\widthof{\scriptsize #2}}{\height}{$#3$}}
+\newcommand\extoverset[3][0pt]{%
+  \mathrel{\overset{\textup{#2}}{\xxoverset{#1}{#2}{#3}}}}
+
+%% Tikzs
+\tikzstyle string=[thin,postaction={decorate},decoration={markings,
+    mark=at position 0.5*\pgfdecoratedpathlength+.5*4pt with {\arrow[scale=1]{stealth}}}]
+    \tikzstyle revstring=[thin,postaction={decorate},decoration={markings,
+    mark=at position 0.5*\pgfdecoratedpathlength+.5*4pt with {\arrowreversed[scale=1]{stealth}}}]
+\newcommand{\diagram}[2]{
+\begin{tikzpicture}[baseline=(current bounding box),scale=#1]
+#2
+\end{tikzpicture}
+}
+
+\tikzstyle trivial=[dashed, thick]

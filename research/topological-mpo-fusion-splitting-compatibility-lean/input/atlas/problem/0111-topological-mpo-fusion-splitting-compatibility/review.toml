@@ -1,0 +1,16 @@
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Main"]
+verdict = "pass"
+note = "The contractions agree with Inamura’s diagrams (IV.10)–(IV.11) and (V.2)–(V.6), including arbitrary positive words, both broken zippers and all four Perron-boundary identities. The conclusion uses common blocking and simultaneous channel maps, with labelled multiplicities, independent nonzero scaling constants and injectivity of each output channel."
+
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Main"]
+fingerprint = "ea1ebc0c52bf0ffb"
+verdict = "pass"
+note = "Compared the renamed theorem, predicates and documented structure fields with the earlier contractions. Definitions IV.10–11 and V.1–6 still use all positive word lengths and the same blocking and maps. The revised guide and source links identify these equations."

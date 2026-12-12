@@ -1,0 +1,232 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\begin{thebibliography}{MdAGR{\etalchar{+}}22}
+
+\bibitem[BBPSN23]{bhardwaj2023categoricallandauparadigmgapped}
+Lakshya Bhardwaj, Lea~E. Bottini, Daniel Pajer, and Sakura Schafer-Nameki.
+\newblock Categorical landau paradigm for gapped phases, 2023.
+
+\bibitem[BBPSN25]{MR4861493}
+Lakshya Bhardwaj, Lea~E. Bottini, Daniel Pajer, and Sakura Sch\"afer-Nameki.
+\newblock Gapped phases with non-invertible symmetries: {$(1+1){\rm d}$}.
+\newblock {\em SciPost Phys.}, 18(1):Paper No. 032, 113, 2025.
+
+\bibitem[BBSNT25a]{PhysRevB.111.054432}
+Lakshya Bhardwaj, Lea~E. Bottini, Sakura Sch\"afer-Nameki, and Apoorv Tiwari.
+\newblock Illustrating the categorical {L}andau paradigm in lattice models.
+\newblock {\em Phys. Rev. B}, 111:054432, Feb 2025.
+
+\bibitem[BBSNT25b]{bhardwaj2025latticemodelsphasestransitions}
+Lakshya Bhardwaj, Lea~E. Bottini, Sakura Schafer-Nameki, and Apoorv Tiwari.
+\newblock Lattice models for phases and transitions with non-invertible
+  symmetries, 2025.
+\newblock \arXiv{2405.05964}.
+
+\bibitem[BJ21]{BJ21}
+Marcel Bischoff and Corey Jones.
+\newblock Computing fusion rules for spherical g-extensions of fusion
+  categories.
+\newblock {\em Selecta Mathematica}, 28(2):26, 2021.
+
+\bibitem[BPSNW25]{Bhardwaj_2025}
+Lakshya Bhardwaj, Daniel Pajer, Sakura Schäfer-Nameki, and Alison Warman.
+\newblock Hasse diagrams for gapless spt and ssb phases with non-invertible
+  symmetries.
+\newblock {\em SciPost Physics}, 19(4), October 2025.
+
+\bibitem[CGRV{\etalchar{+}}25]{cuiper2025gaugingdualityonedimensionalquantum}
+Bram Vancraeynest-De Cuiper, José Garre-Rubio, Frank Verstraete, Kevin
+  Vervoort, Dominic~J. Williamson, and Laurens Lootens.
+\newblock From gauging to duality in one-dimensional quantum lattice models,
+  2025.
+
+\bibitem[CHPJP22]{Chen_2022}
+Quan Chen, Roberto Hernández~Palomares, Corey Jones, and David Penneys.
+\newblock Q-system completion for c⁎ 2-categories.
+\newblock {\em Journal of Functional Analysis}, 283(3):109524, August 2022.
+
+\bibitem[CS23]{Cheng_2023}
+Meng Cheng and Nathan Seiberg.
+\newblock Lieb-schultz-mattis, luttinger, and ’t hooft - anomaly matching in
+  lattice systems.
+\newblock {\em SciPost Physics}, 15(2), August 2023.
+
+\bibitem[EGNO15]{etingof2015tensor}
+P.I. Etingof, S.~Gelaki, D.~Nikshych, and V.~Ostrik.
+\newblock {\em Tensor Categories}.
+\newblock Mathematical surveys and monographs. American Mathematical Society,
+  2015.
+
+\bibitem[EJ25]{evans2025operatoralgebraicapproachfusion}
+David~E. Evans and Corey Jones.
+\newblock An operator algebraic approach to fusion category symmetry on the
+  lattice, 2025.
+
+\bibitem[ENO10]{etingof2009fusioncategorieshomotopytheory}
+Pavel Etingof, Dmitri Nikshych, and Victor Ostrik.
+\newblock Fusion categories and homotopy theory.
+\newblock {\em Quantum Topol.}, 1(3):209--273, 2010.
+
+\bibitem[FMT24]{freed2024topologicalsymmetryquantumfield}
+Daniel~S. Freed, Gregory~W. Moore, and Constantin Teleman.
+\newblock Topological symmetry in quantum field theory, 2024.
+
+\bibitem[GST24]{gorantla2024tensornetworksnoninvertiblesymmetries}
+Pranay Gorantla, Shu-Heng Shao, and Nathanan Tantivasadakarn.
+\newblock Tensor networks for non-invertible symmetries in 3+1d and beyond,
+  2024.
+
+\bibitem[HBJP23]{10.21468/SciPostPhys.15.3.076}
+Peter Huston, Fiona Burnell, Corey Jones, and David Penneys.
+\newblock {Composing topological domain walls and anyon mobility}.
+\newblock {\em SciPost Phys.}, 15:076, 2023.
+
+\bibitem[HJJY25]{hataishi2025structuredhrbimodulesabstract}
+Lucas Hataishi, David Jaklitsch, Corey Jones, and Makoto Yamashita.
+\newblock On the structure of dhr bimodules of abstract spin chains, 2025.
+
+\bibitem[HJLW25]{LCLJ}
+Linzhe Huang, Chunlan Jiang, Zhengwei Liu, and Jinsong Wu.
+\newblock Phase group categories of bimodule quantum channels.
+\newblock {\em Science China Mathematics}, 2025.
+
+\bibitem[HP23]{HP23}
+Andr{\'e} Henriques and David Penneys.
+\newblock Representations of fusion categories and their commutants.
+\newblock {\em Selecta Mathematica}, 29(3):38, 2023.
+
+\bibitem[Ina22]{Inamura_2022}
+Kansei Inamura.
+\newblock On lattice models of gapped phases with fusion category symmetries.
+\newblock {\em Journal of High Energy Physics}, 2022(3), March 2022.
+
+\bibitem[Ina26]{inamura2026remarksnoninvertiblesymmetriestensor}
+Kansei Inamura.
+\newblock Remarks on non-invertible symmetries on a tensor product hilbert
+  space in 1+1 dimensions, 2026.
+
+\bibitem[IO26]{inamura202611dsptphasesfusion}
+Kansei Inamura and Shuhei Ohyama.
+\newblock 1+1d spt phases with fusion category symmetry: interface modes and
+  non-abelian thouless pump, 2026.
+
+\bibitem[JNP25]{jones2025holographybulkboundarylocaltopological}
+Corey Jones, Pieter Naaijkens, and David Penneys.
+\newblock Holography for bulk-boundary local topological order, 2025.
+
+\bibitem[Jon24]{jones2024dhrbimodulesquasilocalalgebras}
+Corey Jones.
+\newblock {DHR} bimodules of quasi-local algebras and symmetric quantum
+  cellular automata.
+\newblock {\em Quantum {Topol}. 15 (2024), no}, 15(3/4):633--686, 2024.
+
+\bibitem[JP17]{MR3687214}
+Corey Jones and David Penneys.
+\newblock Operator algebras in rigid {$\rm C^*$}-tensor categories.
+\newblock {\em Comm. Math. Phys.}, 355(3):1121--1188, 2017.
+
+\bibitem[JSW26]{jones2025quantumcellularautomatacategorical}
+Corey Jones, Kylan Schatz, and Dominic~J. Williamson.
+\newblock Quantum cellular automata and categorical dualities of spin chains.
+\newblock {\em Communications in Mathematical Physics}, 407(4):66, 2026.
+
+\bibitem[KWZ17]{Kong_2017}
+Liang Kong, Xiao-Gang Wen, and Hao Zheng.
+\newblock Boundary-bulk relation in topological orders.
+\newblock {\em Nuclear Physics B}, 922:62–76, September 2017.
+
+\bibitem[LCT26]{lu2026generalizedkramerswannierselfdualityhopfising}
+Da-Chuan Lu, Arkya Chatterjee, and Nathanan Tantivasadakarn.
+\newblock Generalized kramers-wannier self-duality in hopf-ising models, 2026.
+
+\bibitem[LDOV23]{Lootens_2023}
+Laurens Lootens, Clement Delcamp, Gerardo Ortiz, and Frank Verstraete.
+\newblock Dualities in one-dimensional quantum lattice models: Symmetric
+  hamiltonians and matrix product operator intertwiners.
+\newblock {\em PRX Quantum}, 4(2), June 2023.
+
+\bibitem[LDV24]{Lootens_2024}
+Laurens Lootens, Clement Delcamp, and Frank Verstraete.
+\newblock Dualities in one-dimensional quantum lattice models: Topological
+  sectors.
+\newblock {\em PRX Quantum}, 5(1), March 2024.
+
+\bibitem[LOZ23]{Li_2023}
+Linhao Li, Masaki Oshikawa, and Yunqin Zheng.
+\newblock Noninvertible duality transformation between symmetry-protected
+  topological and spontaneous symmetry breaking phases.
+\newblock {\em Physical Review B}, 108(21), December 2023.
+
+\bibitem[LXY25]{lu2025strangecorrelatorstringorder}
+Da-Chuan Lu, Fu~Xu, and Yi-Zhuang You.
+\newblock Strange correlator and string order parameter for non-invertible
+  symmetry protected topological phases in 1+1d, 2025.
+
+\bibitem[LZ24]{Lan_2024}
+Tian Lan and Jing-Ren Zhou.
+\newblock Quantum current and holographic categorical symmetry.
+\newblock {\em SciPost Physics}, 16(2), February 2024.
+
+\bibitem[MdAGR{\etalchar{+}}22]{molnar2022matrixproductoperatoralgebras}
+Andras Molnar, Alberto~Ruiz de~Alarcón, José Garre-Rubio, Norbert Schuch,
+  J.~Ignacio Cirac, and David Pérez-García.
+\newblock Matrix product operator algebras i: representations of weak hopf
+  algebras and projected entangled pair states, 2022.
+
+\bibitem[MLC24]{ma2024quantumcellularautomatasymmetric}
+Ruochen Ma, Yabo Li, and Meng Cheng.
+\newblock Quantum cellular automata on symmetric subalgebras, 2024.
+
+\bibitem[MYLG25]{meng2025noninvertiblesptsonsiterealization}
+Chenqi Meng, Xinping Yang, Tian Lan, and Zhengcheng Gu.
+\newblock Non-invertible spts: an on-site realization of (1+1)d anomaly-free
+  fusion category symmetry, 2025.
+
+\bibitem[NO22]{Naaijkens_2022}
+Pieter Naaijkens and Yoshiko Ogata.
+\newblock The split and approximate split property in 2d systems: Stability and
+  absence of superselection sectors.
+\newblock {\em Communications in Mathematical Physics}, 392(3):921–950, March
+  2022.
+
+\bibitem[SS24a]{Seiberg:2023cdc}
+Nathan Seiberg and Shu-Heng Shao.
+\newblock {Majorana chain and Ising model - (non-invertible) translations,
+  anomalies, and emanant symmetries}.
+\newblock {\em SciPost Phys.}, 16(3):064, 2024.
+
+\bibitem[SS24b]{seifnashri2024clusterstatenoninvertiblesymmetry}
+Sahand Seifnashri and Shu-Heng Shao.
+\newblock Cluster state as a non-invertible symmetry protected topological
+  phase, 2024.
+
+\bibitem[SSS24]{Seiberg_2024}
+Nathan Seiberg, Sahand Seifnashri, and Shu-Heng Shao.
+\newblock Non-invertible symmetries and lsm-type constraints on a tensor
+  product hilbert space.
+\newblock {\em SciPost Physics}, 16(6), June 2024.
+
+\bibitem[TTVV24]{Tantivasadakarn_2024}
+Nathanan Tantivasadakarn, Ryan Thorngren, Ashvin Vishwanath, and Ruben
+  Verresen.
+\newblock Long-range entanglement from measuring symmetry-protected topological
+  phases.
+\newblock {\em Physical Review X}, 14(2), June 2024.
+
+\bibitem[TVV23]{Tantivasadakarn_2023}
+Nathanan Tantivasadakarn, Ashvin Vishwanath, and Ruben Verresen.
+\newblock Hierarchy of topological order from finite-depth unitaries,
+  measurement, and feedforward.
+\newblock {\em PRX Quantum}, 4(2), June 2023.
+
+\bibitem[TY98]{TAMBARA1998692}
+Daisuke Tambara and Shigeru Yamagami.
+\newblock Tensor categories with fusion rules of self-duality for finite
+  abelian groups.
+\newblock {\em Journal of Algebra}, 209(2):692--707, 1998.
+
+\bibitem[Ver22]{10.1063/5.0071215}
+Dominic Verdon.
+\newblock A covariant {S}tinespring theorem.
+\newblock {\em J. Math. Phys.}, 63(9):091705, 09 2022.
+
+\end{thebibliography}
