@@ -29,19 +29,19 @@ theorem fusion_splitting_compatibility (d x y m : ℕ) (dim : Fin (m + 1) → �
 | 范围 | 实测 | 证据 |
 | --- | --- | --- |
 | 题面身份 | Definition 和输入副本逐字节相同，声明头相同。解答相对 Challenge 多导入 `MPO.Fusion` 并用具体证明代替占位。 | [输入哈希](../input/SHA256) · [工程哈希](check/source.sha256) · [核对程序](../script/check.py) |
-| 源码提交 | 叶仓 `0aec72d8eed3a5860091e50226f292057b75487d`。独立抽取 `output` 和 `input/atlas/lean`，无旧的本单元编译产物，使用共享 Mathlib 覆盖。 | [重建输出](check/rebuild.log) |
+| 源码提交 | 叶仓 `ce9bf310a427456604a40893b1b0511048f4a203`。独立抽取 `output` 和 `input/atlas/lean`，无旧的本单元编译产物，使用共享 Mathlib 覆盖。 | [重建输出](check/rebuild.log) |
 | 环境 | Lean 4.37.0-rc1，提交 `0b77e12952ad39077d80d8bd6b66d601f225c321`，Lake 5.0.0-src+0b77e12，arm64 macOS。9 个 Lake 包的 Git 提交与文件许可均匹配。 | [依赖核对](../output/provenance/Lake.tsv) · [许可](../output/license/README.md) |
 | 解答构建 | 16 个本地模块含锁定定义，Lake 报告 5695 项，含缓存依赖。第二次构建的核查输出与第一次逐字节相同。 | [审计入口](../output/Audit.lean) · [类型与 25 项传递公理输出](check/axiom.log) |
 | 默认沙箱 | 未启动。macOS 不提供 `bwrap` 所需的 Linux 命名空间，退出码 2。 | [原始错误](check/sandbox.log) |
 | Comparator | 本地显式关闭沙箱，退出 0，`accepted`。解析依赖、构建、导出、比对声明、公理检查与默认 Lean 核均成功。 | [JSON](check/comparator.json) · [资源记录](check/comparator.time) |
 | Comparator 加强重放 | 从重建目录运行 `--paranoid`，退出 0，`accepted`。Lean default、Lean paranoid、lean4lean、nanoda、con-leche、con-ron 六项均为 `success`。 | [JSON](check/paranoid.json) · [资源记录](check/paranoid.time) |
-| 补充推论 | `b541077` 增加的 `MPO.Endpoint`、`MPO.Channel` 单独实编，五项公理检查通过。 | [构建](check/supplement-build.log) · [类型与公理](check/supplement.log) |
+| 补充推论 | `6c95153` 增加的 `MPO.Endpoint`、`MPO.Channel` 单独实编，五项公理检查通过。 | [构建](check/supplement-build.log) · [类型与公理](check/supplement.log) |
 
 主定理的公理集合恰为 `propext`、`Classical.choice`、`Quot.sound`。[Comparator 配置](../output/comparator.json)只允许这三项。两份报告内的 `sorry` 警告来自原题 Challenge 的第 14 行。解答只在另一个环境中导入 Definition 和证明模块，没有导入 Challenge。加强重放中 con-leche 与 con-ron 各报告将两个 Nat 声明提前处理，结果均为成功。两者各报告 40,466 条，lean4lean 报告 40,463 条，保留各工具原有计数。
 
 ## 可恢复性
 
-另取 `b541077` 的全部源码，在没有本地构建文件的副本上运行 [check.py](../script/check.py) 生成共享依赖配置。第二次调用也能识别相同的配置。运行 `lake build Solution` 和 `lake build MPO`，分别导入两套核查文件，主定理和附录的输出均与归档逐字节相同。见[恢复日志](check/restore.log)和[静态摘要核对](check/consistency.log)。恢复测试复用了锁定的依赖缓存，未重新下载整套 Mathlib。
+另取 `6c95153` 的全部源码，在没有本地构建文件的副本上运行 [check.py](../script/check.py) 生成共享依赖配置。第二次调用也能识别相同的配置。运行 `lake build Solution` 和 `lake build MPO`，分别导入两套核查文件，主定理和附录的输出均与归档逐字节相同。见[恢复日志](check/restore.log)和[静态摘要核对](check/consistency.log)。恢复测试复用了锁定的依赖缓存，未重新下载整套 Mathlib。
 
 ## 复核边界
 
