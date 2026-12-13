@@ -1,6 +1,6 @@
 # 上游核对
 
-2026-12-12 UTC。先读本机 `research-discussion/zoo/lean/review/{solved-core,upstream}.md`，再对[远端提交](check/upstream.tsv)及源码复查。检索范围内没有定位到以 #111 这组条件给出全部 V.2–6 的 Lean 声明。这个记录不主张优先权。
+2026-12-12 UTC。先读本机 `research-task/task/research-swarm/lean/review/{solved-core,upstream}.md`，再对[远端提交](check/upstream.tsv)及源码复查。检索范围内没有定位到以 #111 这组条件给出全部 V.2–6 的 Lean 声明。这个记录不主张优先权。
 
 ## 相似与约化
 
