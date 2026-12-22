@@ -79,4 +79,4 @@ The proof pairs $G_l$ with $R_z$ before invoking uniqueness. Put $K=G_l L_z^{-1}
 ## 附录 · Corollary
 
 * [`endpoint_two`](MPO/Endpoint.lean#L22) 直接以迹一边界和任意满足双站点 `Compatible` 的映射给出上式及通道转移本征值 $D$。It recovers the trace-normalized formula for any compatible pair of maps.
-* [`pair_perron`](MPO/Channel.lean#L34) 验证分块后的谱界。[`channel_topological_two`](MPO/Channel.lean#L136) 把四个端点单位分别消去，得到双站点通道的 `Topological`。This verifies the implication discussed in [Inamura, Section V](../input/manuscript/input/arxiv-2602.12053v3/source/Tens_Prod.tex#L1797) for the supplied datum. The corollary is separate from the proof submitted to Comparator.
+* [`pair_perron`](MPO/Channel.lean#L34) 验证分块后的谱界。[`channel_topological_two`](MPO/Channel.lean#L136) 把四个端点单位分别消去，得到双站点通道的 `Topological`。This verifies the implication discussed in [Inamura, Section V](../input/manuscript/input/arxiv-2602.12053v3/README.md) for the supplied datum. The corollary is separate from the proof submitted to Comparator.
