@@ -1,6 +1,6 @@
 # 111. Fusion and splitting compatibility for topological injective MPOs
 
-[Main comparison table](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-111)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-111)
 
 Stable problem ID: 111. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-[Admission audit](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Screening S11](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-23.md#s11-fusionsplitting-compatibility-for-topological-injective-mpos) · [Evaluation criteria](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
+[Admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Screening S11](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-23.md#s11-fusionsplitting-compatibility-for-topological-injective-mpos) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
 
 Scope: a **candidate affirmative answer to a source question**, namely Question 1 of [Inamura, 2602.12053v3, Section VII](https://arxiv.org/html/2602.12053v3#S7). The selected tensor class is fixed by that version. The proposition concerns microscopic tensor compatibility; it does not quantify over every conceivable realization of noninvertible symmetry in QFT.
 
@@ -92,4 +92,4 @@ A counterexample would show that these sufficient tensor identities are not auto
 
 ## Relation to existing atlas targets
 
-The [fermionic lattice-onsiteability problem #96](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/96-fermionic-lattice-onsiteability.md) fixes finite-group fermionic actions and asks for a circuit-level onsiteability criterion. The present target instead concerns noninvertible bosonic MPO channels and their index compatibility. Neither proposition contains the other. The earlier unadmitted Property F direction asks about braid-group representations of categories; it is also a separate target. No new numbered subproblem is required for the weak-integrality consequence of this proposition.
+The [fermionic lattice-onsiteability problem #96](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/96-fermionic-lattice-onsiteability.md) fixes finite-group fermionic actions and asks for a circuit-level onsiteability criterion. The present target instead concerns noninvertible bosonic MPO channels and their index compatibility. Neither proposition contains the other. The earlier unadmitted Property F direction asks about braid-group representations of categories; it is also a separate target. No new numbered subproblem is required for the weak-integrality consequence of this proposition.

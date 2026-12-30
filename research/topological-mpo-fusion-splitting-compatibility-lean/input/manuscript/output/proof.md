@@ -6,7 +6,7 @@ The proof below constructs the simultaneous maps and all four nonzero constants.
 
 ## Source and convention
 
-The tensor definitions are those of [Inamura, arXiv:2602.12053v3](https://arxiv.org/pdf/2602.12053v3), Definition IV.1 and Definitions V.1–V.3, printed pages 18 and 34–35. The diagrams on those pages were inspected directly; the local [author source](../input/arxiv-2602.12053v3/source/Tens_Prod.tex) omits the diagram files. All subsequent lemmas are derived here.
+The tensor definitions are those of [Inamura, arXiv:2602.12053v3](https://arxiv.org/pdf/2602.12053v3), Definition IV.1 and Definitions V.1–V.3, printed pages 18 and 34–35. The diagrams on those pages were inspected directly; the local [author source](../input/arxiv-2602.12053v3/README.md) omits the diagram files. All subsequent lemmas are derived here.
 
 For a tensor \(A\), write \(A^{ij}\) for its virtual matrix at physical output \(i\) and input \(j\), acting from the left virtual bond to the right virtual bond. Thus a word with sites \(p_1,\ldots,p_n\), in spatial order, has virtual matrix \(A^{p_n}\cdots A^{p_1}\). Each \(p_t\) denotes an output/input pair. Its periodic coefficient is the trace of that matrix.
 
